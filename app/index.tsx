@@ -40,3 +40,4 @@ const styles = StyleSheet.create({
     padding: 16,
   },
 });
+// lesson 3 start
